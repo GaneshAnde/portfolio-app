@@ -1,0 +1,42 @@
+{
+  "name": "Bhanu Naga Peddi Ganesh Ande",
+  "title": "Senior Android Developer",
+  "summary": "Android developer with 3.5+ years building native, scalable apps (MVVM, Compose, DI, CI/CD). Passionate about performance, offline-first, and clean architecture.",
+  "photoUrl": null,
+  "skills": {
+    "Languages": ["Kotlin", "Java", "SQL"],
+    "Android": ["Jetpack Compose", "ViewModel", "Navigation", "Room", "WorkManager", "DataStore", "Hilt", "Coroutines", "Flows"],
+    "Testing": ["JUnit", "MockK", "Robolectric", "Compose UI Test"],
+    "Tooling": ["Gradle", "GitHub Actions", "Firebase Crashlytics"],
+    "Patterns": ["MVVM", "Clean Architecture", "Repository", "Use Cases"]
+  },
+  "experience": [
+    {
+      "company": "IndiaMart InterMesh Limited",
+      "role": "Android Developer",
+      "start": "May 2021",
+      "end": "Dec 2024",
+      "bullets": [
+        "Owned feature X (Compose + offline cache) used by 500k+ MAU.",
+        "Reduced cold start by 35% with baseline profiles and lazy layouts.",
+        "Introduced CI (GitHub Actions) for lint, tests, signed builds."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce App",
+      "description": "Catalog, cart, checkout, offline cache, pagination.",
+      "tech": ["Kotlin", "Compose", "Hilt", "Room", "Paging3"],
+      "link": "https://github.com/yourname/ecommerce",
+      "storeLink": null
+    },
+    {
+      "name": "Food Delivery",
+      "description": "Real-time order tracking with WebSockets and maps.",
+      "tech": ["Kotlin", "Compose", "Hilt", "Maps", "FCM"],
+      "link": "https://github.com/yourname/food-delivery",
+      "storeLink": null
+    }
+  ]
+}
